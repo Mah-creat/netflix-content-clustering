@@ -1,82 +1,110 @@
-\# 🎬 Netflix Content Clustering and Finder
+# Netflix Content Clustering & Finder
 
+Welcome to my **Netflix Content Clustering** project! It analyses 7,787 Netflix titles, groups similar ones using **text clustering**, and lets you find titles by describing what you want to watch.
 
+**[🎬 Try the Live App](https://netflix-content-clustering-8xrqhfpu2q9cpkpb64hmky.streamlit.app/)**
 
-!\[Python](https://img.shields.io/badge/Python-3.12-blue)
+---
 
-!\[scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-orange)
+## 🚀 Project Highlights
 
-!\[Streamlit](https://img.shields.io/badge/App-Streamlit-red)
+- Live **Streamlit app** that finds titles from a typed description
+- Text processing with **TF-IDF and TruncatedSVD**
+- Compared **three clustering models**
+- **14 content clusters**, including anime, stand-up comedy and horror
 
+---
 
+## 📊 App Preview
 
-Describe what you want to watch and get matching Netflix titles.
+![App screenshot](app_screenshot.png)
 
+---
 
+## 📝 Project Description
 
-\### 🚀 \[Try the live app](https://netflix-content-clustering-8xrqhfpu2q9cpkpb64hmky.streamlit.app/)
+This project includes:
 
+- Cleaning and preprocessing the Netflix dataset
+- Exploring the data with **15 charts** and **3 hypothesis tests**
+- Processing **description, genre and cast** text
+- Clustering similar titles and naming each group
 
+---
 
-!\[App screenshot](app\_screenshot.png)
-
-
-
-\## ⚙️ How it works
-
-
+## ⚙️ How It Works
 
 ```mermaid
-
 flowchart LR
-
-&#x20;   A\[Text] --> B\[Cleaning] --> C\[TF-IDF] --> D\[SVD] --> E\[K-Means] --> F\[Closest titles]
-
+    A[Text] --> B[Cleaning] --> C[TF-IDF] --> D[SVD] --> E[K-Means] --> F[Clusters]
 ```
 
+---
 
+## 🏆 Model Comparison
 
-\## 📊 Model comparison
-
-
-
-| Model | Clusters | Silhouette | Davies-Bouldin |
-
-|---|---|---|---|
-
-| \*\*K-Means\*\* ✅ | 14 | \*\*0.098\*\* | \*\*3.16\*\* |
-
+| Model | Clusters | Silhouette (higher is better) | Davies-Bouldin (lower is better) |
+|---|:---:|:---:|:---:|
+| **K-Means** ✅ | **14** | **0.098** | **3.16** |
 | Gaussian Mixture | 15 | 0.091 | 3.21 |
-
 | Agglomerative | 6 | 0.065 | 3.25 |
 
+---
 
+## 🛠️ Tools & Technologies
 
-Higher Silhouette and lower Davies-Bouldin are better.
+- **Python (pandas, matplotlib, seaborn)** – data cleaning and EDA
+- **NLTK** – text preprocessing
+- **scikit-learn** – TF-IDF, dimensionality reduction and clustering
+- **Streamlit** – web app
+- **Google Colab** – analysis notebook
 
+---
 
+## 📁 Folder Structure
 
-\## 🔍 Key findings
+```
+netflix-content-clustering/
+├── app.py
+├── app_screenshot.png
+├── netflix.csv
+├── netflix_clusters.csv
+├── netflix_kmeans_model.joblib
+├── Netflix_Clustering_ML.ipynb
+├── requirements.txt
+└── README.md
+```
 
-\- Movies (5,377) outnumber TV Shows (2,410)
+---
 
-\- TV Shows rose from about 30% to 35% of additions between 2019 and 2020
+## 🧭 How to Use
 
-\- Clusters include anime, stand-up comedy, documentaries and horror
+1. Open the [live app](https://netflix-content-clustering-8xrqhfpu2q9cpkpb64hmky.streamlit.app/)
+2. Describe what you want to watch, such as `funny Christmas movie for family`
+3. Click **Find titles**
 
+---
 
+## 💡 Key Insights
 
-\## ⚠️ Limitations
+| | Insight |
+|:---:|---|
+| 🎞️ | **Movies dominate** – 5,377 movies vs. 2,410 TV shows |
+| 🌍 | **The United States leads** – 3,297 titles, followed by India with 990 |
+| 🔞 | **Mature content is common** – TV-MA is the most frequent rating |
+| 📺 | **TV share grew** – from about 30% of additions in 2019 to 35% in 2020 |
+| ⏱️ | **Typical movie length** – about 99 minutes on average |
 
-\- Clusters overlap
+---
 
-\- The app searches only within the predicted cluster
+## ⚠️ Limitations
 
-\- No viewing data to test recommendations
+- Clusters overlap, as the low Silhouette score shows
+- The app searches only within the predicted cluster
+- No viewing data is available to test the recommendations
 
+---
 
+## 🔗 Repository Link
 
-\## 🛠️ Tools
-
-Python, Pandas, Scikit-learn, NLTK, Streamlit
-
+[GitHub Repository](https://github.com/Mah-creat/netflix-content-clustering)
