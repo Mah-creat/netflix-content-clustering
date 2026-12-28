@@ -83,6 +83,21 @@ netflix-content-clustering/
 2. Describe what you want to watch, such as `funny Christmas movie for family`
 3. Click **Find titles**
 
+### 🔎 Search Tips
+
+Describe the **genre, mood or story**. Searching by exact title is not supported.
+
+| If you want | Try typing |
+|---|---|
+| 😂 Comedy | `stand up comedy special` |
+| 👻 Horror | `scary story in a haunted house` |
+| ❤️ Romance | `romantic love story` |
+| 👨‍👩‍👧 Family | `funny Christmas movie for family` |
+| 🐉 Anime | `anime series with magic and battles` |
+| 🌿 Documentary | `documentary about nature` |
+| 💥 Action | `action movie with a cop` |
+| 🚀 Sci-Fi | `science fiction space adventure` |
+
 ---
 
 ## 💡 Key Insights
